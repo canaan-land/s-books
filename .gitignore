@@ -1,1 +1,5 @@
 site/
+.cache/
+.venv/
+.vscode/
+docs/print_page/index.md
