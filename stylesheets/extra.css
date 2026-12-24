@@ -1,0 +1,55 @@
+/* Ensure all ordered lists use decimal numbering */
+ol {
+    list-style-type: decimal !important;
+}
+
+.md-typeset .book-print {
+    float: right;
+    padding: .3rem;
+    color: var(--md-default-fg-color--light);
+    cursor: pointer;
+}
+
+.md-typeset .book-print:is(:hover, :focus-visible) {
+    color: var(--md-accent-fg-color);
+}
+
+.book-print svg {
+    display: block;
+    width: 1.2rem;
+    height: 1.2rem;
+    fill: currentColor;
+}
+
+.book-cover {
+    cursor: zoom-in;
+    vertical-align: middle;
+}
+
+.book-preview {
+    margin: auto;
+    border: none;
+    padding: 0;
+    cursor: zoom-out;
+}
+
+.book-preview::backdrop {
+    background: rgb(0 0 0 / 80%);
+}
+
+.book-preview img {
+    display: block;
+    width: auto;
+    max-width: 90vw;
+    max-height: 90vh;
+}
+
+@media print {
+    .book-print {
+        display: none;
+    }
+
+    .md-typeset h1:not(:first-of-type) {
+        break-before: page;
+    }
+}
